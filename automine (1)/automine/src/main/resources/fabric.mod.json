@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "automine",
+  "version": "${version}",
+  "name": "AutoMine",
+  "description": "Kopie i na zmiane wpisuje /home oraz /home 2. Klawisz R wlacza/wylacza.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.automine.AutoMineClient"] },
+  "depends": { "fabricloader": ">=0.17.0", "minecraft": ">=1.21.10 <=1.21.11", "java": ">=21", "fabric-api": "*" }
+}
